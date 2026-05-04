@@ -1,0 +1,40 @@
+# Binaries for programs and plugins
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, build with `go test -c`
+*.test
+
+# Test binary, build with `go test -c`
+*.out
+
+# Vendor directory
+vendor/
+
+# Go workspace
+go.work
+
+# Environment variables
+.env
+
+# IDE 
+.vscode/
+.idea/
+*.swp
+*.swo
+
+.DS_Store
+Thumbs.db 
+
+uploads/
+
+# Database
+*.db
+*.sqlite
+
+# Logs
+*.log
